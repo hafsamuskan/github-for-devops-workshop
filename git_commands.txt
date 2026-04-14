@@ -13,11 +13,47 @@ git restore testing.py : To restore a removed and tracked file
 
 ----
 
-git push set-url origin https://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@github.com/hafsamuskan/github-for-devops-workshop.git
+git remote set-url origin https://token@github.com/hafsamuskan/github-for-devops-workshop.git
 
 > https:// token-name@github.com/repository path
 
 git push origin master : Pushes the local repository to the github
 
-git clone <https url>
+git clone <https url>Enumerating objects: 8, done.                            or-devops-workshop> 
+Counting objects: 100% (8/8), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 910 bytes | 910.00 KiB/s, done.
+Total 6 (delta 1), reused 0 (delta 0), pack-reused 0     
+remote: Resolving deltas: 100% (1/1), done.
+remote: error: GH013: Repository rule violations found for refs/heads/master.
+remote:
+remote: - GITHUB PUSH PROTECTION
+remote:   —————————————————————————————————————————      
+remote:     Resolve the following violations before pushing again
+remote:
+remote:     - Push cannot contain secrets
+remote:
+remote:
+remote:      (?) Learn how to resolve a blocked push     
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push
+remote:
+remote:
+remote:       —— GitHub Personal Access Token ——————————————————————
+remote:        locations:
+remote:          - commit: 122588e30638664f01bd63454e24b8046007bc45
+remote:            path: git_commands.txt:16
+remote:          - commit: 00e5f5c34741a81a24e89c096d152f0b387cdf06
+remote:            path: git_commands.txt:16
+remote:
+remote:        (?) To push, remove secret from commit(s) 
+or follow this URL to allow the secret.
+remote:        https://github.com/hafsamuskan/github-for-devops-workshop/security/secret-scanning/unblock-secret/3CLlneUx3gXf8NWdjrniuIuB99W
+remote:8
+remote:
+remote:
+To https://github.com/hafsamuskan/github-for-devops-workshop.git
+ ! [remote rejected] master -> master (push declined due 
+to repository rule violations)
+error: failed to push some refs to 'https://github.com/hafsamuskan/github-for-devops-worksho
 
