@@ -1,0 +1,20 @@
+git init
+git status
+
+git add testing.py : to add the testing.py to statging area
+
+git rm --cached testing.py : to remove from the staging area
+
+git commit -m "Added testing file" : to commit with a message
+
+rm testing.py : To remove a file
+
+git restore testing.py : To restore a removed and tracked file
+
+----
+
+git push set-url origin https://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@github.com/hafsamuskan/github-for-devops-workshop.git
+
+> https:// token-name@github.com/repository path
+
+git push origin master : Pushes the local repository to the GitHuss
