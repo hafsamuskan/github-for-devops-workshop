@@ -17,4 +17,7 @@ git push set-url origin https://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@github.
 
 > https:// token-name@github.com/repository path
 
-git push origin master : Pushes the local repository to the GitHuss
+git push origin master : Pushes the local repository to the github
+
+git clone <https url>
+
