@@ -13,7 +13,7 @@ git restore testing.py : To restore a removed and tracked file
 
 ----
 
-git remote set-url origin https://token@github.com/hafsamuskan/github-for-devops-workshop.git
+git remote set-url origin https://<YOUR_TOKEN>@github.com/hafsamuskan/github-for-devops-workshop.git
 
 > https:// token-name@github.com/repository path
 
